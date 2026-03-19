@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="تواصل مع لوفينغ هومز للحجز والاستفسار عن خدمات رعاية الكلاب." />
+  <title>لوفينغ هومز | تواصل معنا</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="contact" id="top">
+  <a class="skip-link" href="#main-content">تخطي إلى المحتوى الرئيسي</a>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="logo.svg" alt="" aria-hidden="true" />
+        <span class="brand-name">لوفينغ هومز</span>
+      </a>
+      <button id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="main-nav">القائمة</button>
+      <nav id="main-nav" class="main-nav" aria-label="التنقل الرئيسي">
+        <a href="index.html" data-link="home">الرئيسية</a>
+        <a href="about.html" data-link="about">عن الشركة</a>
+        <a href="services.html" data-link="services">الخدمات</a>
+        <a href="packages.html" data-link="packages">الحزم</a>
+        <a href="contact.html" data-link="contact">تواصل معنا</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container page-main">
+    <section class="section">
+      <h1 class="page-title">تواصل معنا</h1>
+      <p class="section-intro">اترك بياناتك وسيقوم الفريق بالتواصل معك قريبًا.</p>
+      <div class="contact-layout">
+        <form id="contactForm" class="contact-form" action="#" method="post" novalidate>
+          <div>
+            <label for="name">الاسم الكامل</label>
+            <input id="name" name="name" type="text" required />
+            <small class="error" id="nameError" aria-live="polite"></small>
+          </div>
+          <div>
+            <label for="phone">رقم الهاتف</label>
+            <input id="phone" name="phone" type="tel" required />
+            <small class="error" id="phoneError" aria-live="polite"></small>
+          </div>
+          <div>
+            <label for="package">الحزمة المطلوبة</label>
+            <select id="package" name="package" required>
+              <option value="">اختر الحزمة</option>
+              <option value="المميزة">المميزة</option>
+              <option value="الكلاسيكية">الكلاسيكية</option>
+              <option value="اليوم">اليوم</option>
+              <option value="مخصصة">مخصصة</option>
+            </select>
+            <small class="error" id="packageError" aria-live="polite"></small>
+          </div>
+          <div>
+            <label for="message">ملاحظات إضافية</label>
+            <textarea id="message" name="message" rows="5" placeholder="اكتب أي تفاصيل إضافية عن كلبك"></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">إرسال الطلب</button>
+          <p class="success-msg" id="successMessage" aria-live="polite"></p>
+        </form>
+
+        <aside class="contact-side">
+          <img class="section-photo" src="https://placedog.net/1200/900?id=113" alt="كلب ينتظر الاستقبال داخل مركز الرعاية" loading="lazy" />
+          <ul class="contact-list">
+            <li><strong>الموقع:</strong> هونج كونج</li>
+            <li><strong>الهاتف:</strong> +852 3000 1122</li>
+            <li><strong>البريد:</strong> doghotel@gmail.com</li>
+            <li><strong>ساعات الاستقبال:</strong> يوميًا 08:00 - 21:00</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>© <span id="year"></span> لوفينغ هومز - جميع الحقوق محفوظة</p>
+      <a href="#top" class="back-top">العودة للأعلى</a>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+  <script src="forms.js"></script>
+</body>
+</html>

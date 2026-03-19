@@ -1,0 +1,20 @@
+﻿<svg width="72" height="72" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Loving Homes logo">
+  <defs>
+    <linearGradient id="warm" x1="10" y1="8" x2="62" y2="64" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E3975E"/>
+      <stop offset="1" stop-color="#C5692F"/>
+    </linearGradient>
+    <linearGradient id="mint" x1="19" y1="26" x2="53" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3BAA99"/>
+      <stop offset="1" stop-color="#1F7A6C"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="60" height="60" rx="18" fill="#FFF8EE"/>
+  <path d="M12 34L36 14L60 34" stroke="url(#warm)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M20 33V54C20 56.2091 21.7909 58 24 58H48C50.2091 58 52 56.2091 52 54V33" stroke="url(#warm)" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="30" cy="40" rx="4" ry="5" fill="url(#mint)"/>
+  <ellipse cx="42" cy="40" rx="4" ry="5" fill="url(#mint)"/>
+  <ellipse cx="25" cy="48" rx="4" ry="5" fill="url(#mint)"/>
+  <ellipse cx="47" cy="48" rx="4" ry="5" fill="url(#mint)"/>
+  <path d="M36 43C39.9 43 43 45.7 43 49C43 52.3 39.9 55 36 55C32.1 55 29 52.3 29 49C29 45.7 32.1 43 36 43Z" fill="url(#mint)"/>
+</svg>
